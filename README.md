@@ -4,6 +4,8 @@ i make cool stuff like cloud client!
 
 check my site for my pgp key
 
+[play some games in web browser (ported)](https://games.cloudwaddie.com/)
+
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=madushadhanushka&theme=tokyonight" alt="mystreak"/>
 <img src="https://raw.githubusercontent.com/cloudwaddie/cloudwaddie/output/snake.svg" alt="Snake animation" />
